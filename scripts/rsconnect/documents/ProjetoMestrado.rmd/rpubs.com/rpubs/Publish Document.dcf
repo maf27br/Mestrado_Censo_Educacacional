@@ -1,0 +1,11 @@
+name: Publish Document
+title:
+username:
+account: rpubs
+server: rpubs.com
+hostUrl: rpubs.com
+appId: https://api.rpubs.com/api/v1/document/953475/c30fc419f8544dd093d5585f5f1bdb80
+bundleId: https://api.rpubs.com/api/v1/document/953475/c30fc419f8544dd093d5585f5f1bdb80
+url: http://rpubs.com/publish/claim/953475/3ce57538ec634dd5ab15d3ae2ed81d58
+when: 1665320537.94855
+lastSyncTime: 1665320537.94857
